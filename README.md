@@ -16,3 +16,5 @@ The platform automatically:
 - **Data Engineering:** NVIDIA cuDF (RAPIDS)
 - **Gen AI:** Google Gemini 2.5-Flash API
 - **License:** MIT
+
+##Note on Deployment: To demonstrate the 14.2X NVIDIA cuDF hardware acceleration, this pipeline is deployed on Google Colab to utilize cloud-hosted NVIDIA T4 GPUs, as standard free-tier web hosting platforms do not support the required CUDA environment.
